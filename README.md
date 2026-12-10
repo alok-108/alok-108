@@ -2,7 +2,7 @@
 
 # 👨‍💻 Alok Pandey
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=61AFEF&center=true&vcenter=true&width=740&lines=AI%2FML+Engineer+%26+Researcher+%40+IIT+Patna;80+Merged+External+PRs+%C2%B7+29+Orgs+%C2%B7+178%2B+Total+PRs;Scientific+ML%2C+Quantum+Computing+%26+Numerical+Methods;Creator+of+SciProof+%26+AgentWire+(Zenodo+DOIs);Research+on+ORCID+(0009-0007-7867-5939))](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=61AFEF&center=true&vcenter=true&width=740&lines=AI%2FML+Engineer+%26+Researcher+%40+IIT+Patna;80+Merged+External+PRs+%C2%B7+28+Orgs+%C2%B7+178%2B+Total+PRs;Scientific+ML%2C+Quantum+Computing+%26+Numerical+Methods;Creator+of+SciProof+%26+AgentWire+(Zenodo+DOIs);Research+on+ORCID+(0009-0007-7867-5939))](https://git.io/typing-svg)
 
 <p align="center">
   <a href="https://alokpandey-nine.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-alokpandey.vercel.app-0B5FFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -46,7 +46,7 @@
   <a href="https://alokpandey-nine.vercel.app/#contributions"><img src="https://img.shields.io/badge/Microsoft_Repos-49_Merged_PRs-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Merged PRs" /></a>
   <a href="https://alokpandey-nine.vercel.app/#contributions"><img src="https://img.shields.io/badge/Issues_Filed-72-e27846?style=for-the-badge" alt="Issues Filed" /></a>
   <a href="https://alokpandey-nine.vercel.app/#contributions"><img src="https://img.shields.io/badge/Accepted_Answers-20-5680e6?style=for-the-badge" alt="Accepted Discussion Answers" /></a>
-  <a href="https://alokpandey-nine.vercel.app/#contributions"><img src="https://img.shields.io/badge/Organisations-29_(41_Repos)-8fbf9a?style=for-the-badge" alt="Organisations and Repositories" /></a>
+  <a href="https://alokpandey-nine.vercel.app/#contributions"><img src="https://img.shields.io/badge/Organisations-28_(41_Repos)-8fbf9a?style=for-the-badge" alt="Organisations and Repositories" /></a>
 </p>
 
 | Organisation | Merged PRs | Highlights |
