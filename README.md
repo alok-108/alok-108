@@ -2,7 +2,7 @@
 
 # 👨‍💻 Alok Pandey
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=61AFEF&center=true&vcenter=true&width=740&lines=AI%2FML+Engineer+%26+Researcher+%40+IIT+Patna;59+Merged+External+PRs+%C2%B7+27+Orgs+%C2%B7+154%2B+Total+PRs;Scientific+ML%2C+Quantum+Computing+%26+Numerical+Methods;Creator+of+SciProof+%26+AgentWire+(Zenodo+DOIs);Research+on+ORCID+(0009-0007-7867-5939))](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=61AFEF&center=true&vcenter=true&width=740&lines=AI%2FML+Engineer+%26+Researcher+%40+IIT+Patna;80+Merged+External+PRs+%C2%B7+29+Orgs+%C2%B7+178%2B+Total+PRs;Scientific+ML%2C+Quantum+Computing+%26+Numerical+Methods;Creator+of+SciProof+%26+AgentWire+(Zenodo+DOIs);Research+on+ORCID+(0009-0007-7867-5939))](https://git.io/typing-svg)
 
 <p align="center">
   <a href="https://alokpandey-nine.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-alokpandey.vercel.app-0B5FFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -42,24 +42,25 @@
 ### 🌍 Open-Source Contributions
 
 <p align="center">
-  <a href="https://alokpandey-nine.vercel.app/#contributions"><img src="https://img.shields.io/badge/Merged_External_PRs-59_(154%2B_Total)-d9a441?style=for-the-badge" alt="Merged External PRs" /></a>
-  <a href="https://alokpandey-nine.vercel.app/#contributions"><img src="https://img.shields.io/badge/Microsoft_Repos-45_Merged_PRs-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Merged PRs" /></a>
-  <a href="https://alokpandey-nine.vercel.app/#contributions"><img src="https://img.shields.io/badge/Issues_Filed-66-e27846?style=for-the-badge" alt="Issues Filed" /></a>
-  <a href="https://alokpandey-nine.vercel.app/#contributions"><img src="https://img.shields.io/badge/Accepted_Answers-18-5680e6?style=for-the-badge" alt="Accepted Discussion Answers" /></a>
-  <a href="https://alokpandey-nine.vercel.app/#contributions"><img src="https://img.shields.io/badge/Organisations-27_(37_Repos)-8fbf9a?style=for-the-badge" alt="Organisations and Repositories" /></a>
+  <a href="https://alokpandey-nine.vercel.app/#contributions"><img src="https://img.shields.io/badge/Merged_External_PRs-80_(178%2B_Total)-d9a441?style=for-the-badge" alt="Merged External PRs" /></a>
+  <a href="https://alokpandey-nine.vercel.app/#contributions"><img src="https://img.shields.io/badge/Microsoft_Repos-49_Merged_PRs-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Merged PRs" /></a>
+  <a href="https://alokpandey-nine.vercel.app/#contributions"><img src="https://img.shields.io/badge/Issues_Filed-72-e27846?style=for-the-badge" alt="Issues Filed" /></a>
+  <a href="https://alokpandey-nine.vercel.app/#contributions"><img src="https://img.shields.io/badge/Accepted_Answers-20-5680e6?style=for-the-badge" alt="Accepted Discussion Answers" /></a>
+  <a href="https://alokpandey-nine.vercel.app/#contributions"><img src="https://img.shields.io/badge/Organisations-29_(41_Repos)-8fbf9a?style=for-the-badge" alt="Organisations and Repositories" /></a>
 </p>
 
 | Organisation | Merged PRs | Highlights |
 | :--- | :---: | :--- |
-| [**Microsoft**](https://github.com/microsoft) | **45** | Core VS Code debug adapter exception breakpoint modes ([`microsoft/vscode#341972`](https://github.com/microsoft/vscode/pull/341972)), 4 fixes in [`microsoft/vscode-js-debug`](https://github.com/microsoft/vscode-js-debug) (WASM debugging, child targets, CDP network tracking), 6 fixes/features in [`microsoft/playwright`](https://github.com/microsoft/playwright), runtime env var alignment in [`microsoft/playwright-mcp#1862`](https://github.com/microsoft/playwright-mcp/pull/1862), and 33 PRs across [`microsoft/vscode-docs`](https://github.com/microsoft/vscode-docs) |
-| [**Puppeteer**](https://github.com/puppeteer) | **2** | Tracing state leakage reset, client disconnect handling & category mutation prevention ([`#15870`](https://github.com/puppeteer/puppeteer/pull/15870)), and iframe accessibility snapshot preservation ([`#15875`](https://github.com/puppeteer/puppeteer/pull/15875)) |
+| [**Microsoft**](https://github.com/microsoft) | **49** | Core VS Code debug adapter exception breakpoint modes ([`microsoft/vscode#341972`](https://github.com/microsoft/vscode/pull/341972)), 7 fixes in [`microsoft/vscode-js-debug`](https://github.com/microsoft/vscode-js-debug) (WASM debugging, stepOver/stepOut, scope evaluation, CDP network tracking), BSON numeric preservation in [`microsoft/vscode-documentdb#1148`](https://github.com/microsoft/vscode-documentdb/pull/1148), 6 fixes/features in [`microsoft/playwright`](https://github.com/microsoft/playwright), runtime env var alignment in [`microsoft/playwright-mcp#1862`](https://github.com/microsoft/playwright-mcp/pull/1862), and 33 PRs across [`microsoft/vscode-docs`](https://github.com/microsoft/vscode-docs) |
+| [**ACEsuit (MACE)**](https://github.com/ACEsuit) | **15** | Foundation-model weight & magmom loading ([`#1869`](https://github.com/ACEsuit/mace/pull/1869)), compiled `MaceTorchSimModel` & CPU Inductor fixes ([`#1859`](https://github.com/ACEsuit/mace/pull/1859)), DDP Stage Two sync ([`#1848`](https://github.com/ACEsuit/mace/pull/1848)), differentiable `ChebychevBasis` ([`#1845`](https://github.com/ACEsuit/mace/pull/1845)), `AtomicDielectricMACE` dipole slicing ([`#1849`](https://github.com/ACEsuit/mace/pull/1849)), LoRA `requires_grad` restoration ([`#1846`](https://github.com/ACEsuit/mace/pull/1846)), and per-config loss weighting ([`#1781`](https://github.com/ACEsuit/mace/pull/1781)) |
+| [**Puppeteer**](https://github.com/puppeteer) | **3** | Tracing state leakage reset & disconnect handling ([`#15870`](https://github.com/puppeteer/puppeteer/pull/15870)), iframe accessibility snapshot preservation ([`#15875`](https://github.com/puppeteer/puppeteer/pull/15875)), and awaiting `enableExtensions` in `BrowserLauncher.launch` ([`#15869`](https://github.com/puppeteer/puppeteer/pull/15869)) |
 | [**RustPython**](https://github.com/RustPython) | **4** | CPython `del obj.__dict__` parity ([`#7568`](https://github.com/RustPython/RustPython/pull/7568)), NULL/overflow address bounds guard in `ctypes.from_address` ([`#9976`](https://github.com/RustPython/RustPython/pull/9976)), WASM memory allocation fix ([`#7887`](https://github.com/RustPython/RustPython/pull/7887)), Windows `py_freeze!` build fix ([`#9172`](https://github.com/RustPython/RustPython/pull/9172)) |
 | [**Theochem (QC-Devs)**](https://github.com/theochem) | **3** | Solved Poisson-equation analytical Coulomb potential violation for p-type Gaussians ([`theochem/grid#343`](https://github.com/theochem/grid/pull/343)), fixed MultiExp negative weights & divergence ([`#345`](https://github.com/theochem/grid/pull/345)), added cosine & Dice diversity metrics ([`theochem/Selector#300`](https://github.com/theochem/Selector/pull/300)) |
-| [**ACEsuit (MACE)**](https://github.com/ACEsuit) | **2** | Fixed per-config & property weights across Huber/universal/dipole/polar losses ([`ACEsuit/mace#1781`](https://github.com/ACEsuit/mace/pull/1781)), enabled CLI stage-two learning rate override on resume ([`#1766`](https://github.com/ACEsuit/mace/pull/1766)) |
+| [**Lexsi-Labs & Radius**](https://github.com/Lexsi-Labs) | **3** | Fixed `CallableScenario` run fingerprints ([`AuditKIT#57`](https://github.com/Lexsi-Labs/AuditKIT/pull/57)), significance resampling/seed propagation ([`#55`](https://github.com/Lexsi-Labs/AuditKIT/pull/55)), and `CdpTransport` debugger-detach waiter release ([`radius#51`](https://github.com/sandbox-technologies/radius/pull/51)) |
 | [**Ethereum & EPF**](https://github.com/ethereum) | **3** | Numbered `t8n` transition output by accepted txs ([`ethereum/execution-specs#3849`](https://github.com/ethereum/execution-specs/pull/3849)), conventional commit docs ([`#3759`](https://github.com/ethereum/execution-specs/pull/3759)), Ethereum roadmap sections ([`eth-protocol-fellows/protocol-studies#507`](https://github.com/eth-protocol-fellows/protocol-studies/pull/507)) |
 
 <p align="center">
-  <sub>Explore all 59 merged PRs, 66 issues, and 18 accepted discussion answers interactively at <a href="https://alokpandey-nine.vercel.app/#contributions">alokpandey-nine.vercel.app/#contributions</a></sub>
+  <sub>Explore all 80 merged PRs, 72 issues, and 20 accepted discussion answers interactively at <a href="https://alokpandey-nine.vercel.app/#contributions">alokpandey-nine.vercel.app/#contributions</a></sub>
 </p>
 
 ---
